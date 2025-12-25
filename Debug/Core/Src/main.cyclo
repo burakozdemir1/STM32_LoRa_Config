@@ -1,0 +1,13 @@
+../Core/Src/main.c:96:6:printMessage	1
+../Core/Src/main.c:110:20:LORA_M0	1
+../Core/Src/main.c:116:20:LORA_M1	1
+../Core/Src/main.c:122:29:LORA_AUX	1
+../Core/Src/main.c:127:26:LORA_WaitAUXHigh	4
+../Core/Src/main.c:149:26:LORA_SetNormalMode	3
+../Core/Src/main.c:195:19:LORA_Send	6
+../Core/Src/main.c:270:5:main	1
+../Core/Src/main.c:323:6:SystemClock_Config	4
+../Core/Src/main.c:367:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:402:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:437:13:MX_GPIO_Init	1
+../Core/Src/main.c:495:6:Error_Handler	1

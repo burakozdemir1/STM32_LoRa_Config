@@ -1,0 +1,13 @@
+../Core/Src/main.c:96:6:printMessage	112	static
+../Core/Src/main.c:110:20:LORA_M0	16	static
+../Core/Src/main.c:116:20:LORA_M1	16	static
+../Core/Src/main.c:122:29:LORA_AUX	8	static
+../Core/Src/main.c:127:26:LORA_WaitAUXHigh	24	static
+../Core/Src/main.c:149:26:LORA_SetNormalMode	8	static
+../Core/Src/main.c:195:19:LORA_Send	40	static
+../Core/Src/main.c:270:5:main	16	static
+../Core/Src/main.c:323:6:SystemClock_Config	112	static
+../Core/Src/main.c:367:13:MX_USART1_UART_Init	8	static
+../Core/Src/main.c:402:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:437:13:MX_GPIO_Init	56	static
+../Core/Src/main.c:495:6:Error_Handler	8	static,ignoring_inline_asm
